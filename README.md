@@ -1,9 +1,9 @@
 # hourly-solana-bot-20261227
 
-[![make.fun](https://img.shields.io/badge/make.fun-task-00c853)](https://make.fun)
+[![make.fun u-anhtan7d123-hourly-solana-trading-bb48c7e2](https://img.shields.io/badge/make.fun-u--anhtan7d123--hourly--solana--trading--bb48c7e2-00c853)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Hourly Solana EMA strategy bot — make.fun task page: https://make.fun
+Hourly Solana EMA strategy bot — make.fun task page: https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2
 
 ## Strategy
 Hourly (1h) EMA crossover: fast EMA(12) above slow EMA(26) = buy, below = sell, otherwise hold. See `main.py`.
