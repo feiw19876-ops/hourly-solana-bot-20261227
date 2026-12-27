@@ -1,5 +1,9 @@
 # hourly-solana-bot-20261227
 
+![badge](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)
+![rank](https://make.fun/rank/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)
+![reward](https://make.fun/reward/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)
+
 [![make.fun u-anhtan7d123-hourly-solana-trading-bb48c7e2](https://img.shields.io/badge/make.fun-u--anhtan7d123--hourly--solana--trading--bb48c7e2-00c853)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
